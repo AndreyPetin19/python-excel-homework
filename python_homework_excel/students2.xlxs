@@ -1,0 +1,10 @@
+A1: ID
+B1: Name
+C1: Score1
+D1: Score2
+E1: Score3
+
+
+1 | Ivan | 5   | 4 | 3
+2 | Anna | —   | 5 | 5
+3 | Oleg | abc | 4 | 4
